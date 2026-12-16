@@ -425,7 +425,7 @@
       .bg-2
         .px-5
           .row.justify-content-center.mb-0
-            .col-xl-10
+            .col-xl-11
               .titulo-sexto.color-acento-contenido.mb-2(data-aos="fade-right")
                 h5 Tabla 7.
                 span Análisis del cumplimiento de metas financieras
@@ -451,7 +451,7 @@
                       td.texto-left La meta avanza según lo planeado.
                     tr
                       td.ajuste-border-tabla.texto-left.text-weight-bold Compra de herramienta
-                      td.ajuste-border-tabla.texto-left $1.900.000
+                      td.ajuste-border-tabla.texto-left $900.000
                       td.ajuste-border-tabla.texto-left 6 meses
                       td.ajuste-border-tabla.texto-left $150.000
                       td.ajuste-border-tabla.texto-left $80.000
